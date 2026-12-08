@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/MazenMohamed20/MazenMohamed20/main/assets/13-repo-jobfit-ai.png" alt="jobfit-ai" width="100%">
+  <img src="https://raw.githubusercontent.com/MazenMohamed20/MazenMohamed20/main/assets/30-repo-jobfit-ai.png" alt="jobfit-ai" width="100%">
 </p>
 
 # JobFit AI
@@ -72,4 +72,5 @@ Use the larger job dataset, add a real skills taxonomy, and evaluate on labelled
 ## Author
 
 Mazen Mohamed Fayez, [@MazenMohamed20](https://github.com/MazenMohamed20)
+
 
