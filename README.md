@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/MazenMohamed20/MazenMohamed20/main/assets/13-repo-jobfit-ai.png" alt="jobfit-ai" width="100%">
+</p>
+
 # JobFit AI
 
 Upload a CV as a PDF and get a ranked list of matching job roles, scored by TF-IDF similarity blended with skill overlap.
@@ -68,3 +72,4 @@ Use the larger job dataset, add a real skills taxonomy, and evaluate on labelled
 ## Author
 
 Mazen Mohamed Fayez, [@MazenMohamed20](https://github.com/MazenMohamed20)
+
