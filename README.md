@@ -41,6 +41,7 @@ Python, pandas, scikit-learn (TF-IDF, cosine similarity), pdfplumber, Streamlit.
 app/app.py            Streamlit interface
 main.py               command-line run on a CV
 src/                  cv_reader, skills, model, evaluation, clean_dataset, generate_hybrid
+tests/                unit tests for the skill extraction and the matcher
 data/                 job lists and a sample CV
 ```
 
@@ -49,15 +50,23 @@ data/                 job lists and a sample CV
 ```bash
 git clone https://github.com/MazenMohamed20/JobFit-AI-Resume-Recommendation-System.git
 cd JobFit-AI-Resume-Recommendation-System
-pip install pandas scikit-learn pdfplumber streamlit
+pip install -r requirements.txt
 ```
 
-There is no `requirements.txt` yet, so install the packages above by hand. `src/model.py`, `main.py` and a few helper scripts use absolute Windows paths from the author's machine (`E:\SYNTECXHUB\JobFit AI\...`); change them to `data/jobs_clean.csv` and a CV path of your choice first.
+`src/model.py`, `main.py` and a few helper scripts use absolute Windows paths from the author's machine (`E:\SYNTECXHUB\JobFit AI\...`); change them to `data/jobs_clean.csv` and a CV path of your choice first.
 
 ```bash
 python main.py                 # prints the top 10 matches for one PDF
 streamlit run app/app.py       # the web interface
 ```
+
+## Tests
+
+```bash
+python -m unittest discover -s tests -v
+```
+
+`tests/test_matching.py` covers skill extraction from a CV string and the matcher itself: one row per job, the closest job ranked first, a `Match Score` between 0 and 1 in descending order, and a job with no overlap still getting a score. The matcher is called with an explicit CSV path and plain CV text, so the tests need no PDF, no Windows paths and no Streamlit. `.github/workflows/tests.yml` runs them on every push to `main` and on every pull request.
 
 ## Known issues
 
@@ -72,5 +81,6 @@ Use the larger job dataset, add a real skills taxonomy, and evaluate on labelled
 ## Author
 
 Mazen Mohamed Fayez, [@MazenMohamed20](https://github.com/MazenMohamed20)
+
 
 
